@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data narrative or the evidence embedded in it, please cite it as below."
+authors:
+  - alias: "Kaito-Ayano"
+title: "The Late Payoff: digital-intelligent investment and financial performance in China's listed logistics firms"
+version: v4.4
+date-released: "2026-11-25"
+license: "MIT AND CC-BY-4.0"
+repository-code: "https://github.com/Kaito-Ayano/The-Late-Payoff"
+url: "https://kaito-ayano.github.io/The-Late-Payoff/"
+abstract: "A public-facing data narrative on how digital-intelligent investment converts into financial performance in China's listed logistics firms (32 firms; 309 firm-years, 2016-2025). The panel shows the payoff is late, not absent: contemporaneous effects are near zero, the cumulative dynamic effect accrues through t+3, a readiness threshold lightens the penalty, and governance readiness carries the moderation evidence."
+keywords:
+  - digital transformation
+  - logistics
+  - financial performance
+  - data journalism
+  - China
